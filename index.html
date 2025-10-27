@@ -1,231 +1,281 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum scale=1">
-  <title>Bordeaux River</title>
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
-  <link href="https://use.fontawesome.com/releases/v5.0.6/css/all.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-<nav id="navbar" class="">
-  <div class="nav-wrapper">
-    <!-- Navbar Logo -->
-    <div class="logo">
-      <!-- Logo Placeholder for Inlustration -->
-      <a href="#home"><i></i>Bordeaux River </a>
-    </div>
-
-    <!-- Navbar Liens -->
-    <ul id="menu">
-      <li><a href="#home">Accueil</a></li><!--
-   --><li><a href="#services">Mon compte</a></li><!--
-   --><li><a href="#about">A propos de nous</a></li><!--
-   --><li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-
-<!-- Icone Menu -->
-<div class="menuIcon">
-  <span class="icon icon-bars"></span>
-  <span class="icon icon-bars overlay"></span>
-</div>
-
-
-<div class="overlay-menu">
-  <ul id="menu">
-      <li><a href="#home">Accueil</a></li>
-      <li><a href="#services">Mon compte</a></li>
-      <li><a href="#about">A propos de nous</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-</div>
-
-<div id="banner">
-    <h1></h1>
-
-		<!-- Bouton modal -->
-		<button type="button" class="btn-medium btn-outline-light" data-toggle="modal" data-target="#exampleModal">Se connecter
-		</button>
-
-		<!-- Modal -->
-		<div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
- 		 <div class="modal-dialog" role="document">
-   		 	<div class="modal-content">
-     			 <div class="modal-header">
-       		 		<h5 class="modal-title" id="exampleModalLabel">Connexion</h5>
-        				<button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          					<span aria-hidden="true">&times;</span>
-        				</button>
-     	 		</div>
-      		<div class="modal-body">
-<form>
- 
- 		 <div class="form-group">
-    		<label for="exampleInputEmail1">Adresse mail</label>
-   			<input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Entrer votre email">
-  			<small id="emailHelp" class="form-text text-muted">Votre adresse email est entre de bonne main.</small>
-  		</div>
-
-  		<div class="form-group">
-    		<label for="exampleInputPassword1">Mot de passe</label>
-    		<input type="password" class="form-control" id="exampleInputPassword1" placeholder="Mot de passe">
-  		</div>
-
-  		<div class="form-group form-check">
-    		<input type="checkbox" class="form-check-input" id="exampleCheck1">
-    		<label class="form-check-label" for="exampleCheck1">Rester connecté</label>
- 		</div>
-
-  	<button type="submit" class="btn btn-primary">Se connecter</button>
-</form>
-      			</div>
-
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fermer</button>
-      </div>
-
-    		</div>
-  		</div>
-	</div>
-</div>
-
-<!-- Sélection recherche -->
-<div class="section text-center">
-      <h1>Qu'est-ce que Bordeaux River ?</h1>
-      <div class="container">
-        <div class="row">
-
-          <div class="col-12 col-md-6 col-lg-3">
-            <div class="card">
-              <h3>Un espace de coliving</h3>
-              <p>Des offres de tout type</p>
-              <img src="coliving.jpg">
-              
-            </div>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motel • Creative Film Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <nav class="site-nav">
+        <a class="brand" href="#home">Motel</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="sr-only">Ouvrir le menu</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="navigation" id="primary-navigation">
+          <li><a href="#studio">Studio</a></li>
+          <li><a href="#films">Films</a></li>
+          <li><a href="#mcp">MCP</a></li>
+          <li><a href="#news">Actualités</a></li>
+          <li><a class="link-outline" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source src="https://cdn.coverr.co/videos/coverr-young-woman-in-the-city-6986/1080p.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="hero-eyebrow">Creative Film Studio • Paris</p>
+          <h1>Nous façonnons des expériences visuelles qui touchent et fédèrent.</h1>
+          <p class="hero-description">
+            Motel conçoit des films à la croisée de l'art, de la musique et des marques. Nous donnons vie à des univers singuliers pour des
+            artistes, institutions culturelles et acteurs engagés.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://vimeo.com/76979871" target="_blank" rel="noopener">Voir le showreel</a>
+            <a class="btn btn-secondary" href="#mcp">Découvrir le MCP</a>
           </div>
-
-          <div class="col-12 col-md-6 col-lg-3">
-            <div class="card">
-              <h3>Un espace de coworking</h3>
-              <p> Le lieu de tous les possibles</p>
-              <img src="coworking.jpg">>
-              <
-            </div>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-3">
-            <div class="card">
-              <h3>Les services</h3>
-              <p>Une salle de cinma, de musculation </p>
-              <img src="cinemacoliving.jpg">
-              
-            </div>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-3">
-            <div class="card">
-              <h3>Le lieu</h3>
-              <p>Le quartier Belvedere</p>
-              <img src="cbo.jpg">
-             
-            </div>
-          </div>
-
         </div>
       </div>
-</div>     
+    </header>
 
-<div class="section text-center">
-<h1>Bordeaux river en image </h1>
-</div>      
-
-<!-- Carousel -->
-<div id="carouselFade" class="carousel slide carousel-fade" data-ride="carousel">
-
-        <div class="carousel-inner" role="listbox">
-            <div class="item"> 
-                <div class="carousel-caption">
-                
-                </div>
-            </div>
-
-            <div class="item"> 
-                <div class="carousel-caption">
-                  
-                </div>
-            </div>
-
-             <div class="item active">  
-                <div class="carousel-caption">
-                 
-                </div>
-            </div>
-
-            <div class="item"> 
-                <div class="carousel-caption">
-                  
-                </div>
-            </div>
+    <main>
+      <section class="section section--light" id="studio">
+        <div class="section-intro">
+          <p class="eyebrow">Studio</p>
+          <h2>Nous racontons des histoires qui s'adressent autant à la raison qu'à l'émotion.</h2>
+          <p>
+            Notre équipe mêle réalisation, direction artistique, motion design et narration pour créer des films qui vivent sur toutes les
+            plateformes. Nous accompagnons la réflexion stratégique, l'écriture, la production et la diffusion pour garantir un impact
+            durable.
+          </p>
         </div>
+        <div class="grid grid--3">
+          <article class="card">
+            <p class="card-eyebrow">Production originale</p>
+            <h3>Documentaires & clips</h3>
+            <p>
+              Une écriture sensible et cinématographique pour mettre en lumière des parcours inspirants et des projets musicaux en quête de
+              sens.
+            </p>
+          </article>
+          <article class="card">
+            <p class="card-eyebrow">Marques & institutions</p>
+            <h3>Identités filmées</h3>
+            <p>
+              Nous imaginons des univers immersifs qui subliment votre positionnement et font dialoguer vos publics avec vos engagements.
+            </p>
+          </article>
+          <article class="card">
+            <p class="card-eyebrow">Expériences hybrides</p>
+            <h3>Installations & live</h3>
+            <p>
+              Mapping, scénographies et performances live : nous créons des moments mémorables pour vos évènements physiques et digitaux.
+            </p>
+          </article>
+        </div>
+      </section>
 
-		<!-- Controls -->
-		<a class="left carousel-control" href="#carouselFade" role="button" data-slide="prev">
-            <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-            <span class="sr-only">Previous</span>
-		</a>
+      <section class="section" id="films">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Sélection</p>
+            <h2>Films récents</h2>
+          </div>
+          <a class="link-arrow" href="https://motel.film/" target="_blank" rel="noopener">Catalogue complet</a>
+        </div>
+        <div class="grid grid--4 film-grid">
+          <figure class="film-card">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Portrait monochrome" />
+            <figcaption>
+              <p class="film-category">Clip</p>
+              <h3>Constellation</h3>
+              <p class="film-meta">Réalisé pour Lila Nova · 2024</p>
+            </figcaption>
+          </figure>
+          <figure class="film-card">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80" alt="Danseur en lumière" />
+            <figcaption>
+              <p class="film-category">Performance</p>
+              <h3>Pulse</h3>
+              <p class="film-meta">Collaboration avec Le Flow · 2024</p>
+            </figcaption>
+          </figure>
+          <figure class="film-card">
+            <img src="https://images.unsplash.com/photo-1468777675496-5782faaea55b?auto=format&fit=crop&w=800&q=80" alt="Crépuscule sur une route" />
+            <figcaption>
+              <p class="film-category">Brand content</p>
+              <h3>Horizons</h3>
+              <p class="film-meta">Campagne globale pour Nomad · 2023</p>
+            </figcaption>
+          </figure>
+          <figure class="film-card">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80" alt="Projecteur cinéma" />
+            <figcaption>
+              <p class="film-category">Documentaire</p>
+              <h3>Résonances</h3>
+              <p class="film-meta">Arte Concert · 2023</p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
 
-		<a class="right carousel-control" href="#carouselFade" role="button" data-slide="next">
-            <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-            <span class="sr-only">Next</span>
-		</a>
+      <section class="section section--dark" id="improvements">
+        <div class="section-intro">
+          <p class="eyebrow">Améliorations proposées</p>
+          <h2>Amplifier l'expérience Motel</h2>
+          <p>
+            Nous avons identifié plusieurs axes pour moderniser l'expérience utilisateur et raconter la singularité du studio. Ces pistes
+            favorisent l'engagement, valorisent le savoir-faire et fluidifient la découverte des projets.
+          </p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card card--outline">
+            <h3>Expérience immersive</h3>
+            <p>
+              Utiliser des vidéos pleine largeur et des animations subtiles pour immerger le visiteur dans l'univers Motel tout en assurant
+              des performances web optimales.
+            </p>
+          </article>
+          <article class="card card--outline">
+            <h3>Parcours éditorial clair</h3>
+            <p>
+              Articuler le récit autour des valeurs, des collaborations et des preuves sociales afin de guider le visiteur vers un contact
+              qualifié.
+            </p>
+          </article>
+          <article class="card card--outline">
+            <h3>Accès simplifié aux contenus</h3>
+            <p>
+              Mettre en avant les projets clés via une grille filtrable et un accès rapide au catalogue complet pour dynamiser les
+              consultations.
+            </p>
+          </article>
+        </div>
+      </section>
 
-</div>
+      <section class="section" id="mcp">
+        <div class="section-mcp">
+          <div class="section-mcp__content">
+            <p class="eyebrow">MCP — Motel Creative Pass</p>
+            <h2>Un programme exclusif pour prolonger la rencontre.</h2>
+            <p>
+              Le Motel Creative Pass (MCP) est un espace membre qui centralise les projets en cours, les making-of, les moodboards et des
+              rendez-vous privés. Il renforce le lien avec vos équipes et facilite le suivi créatif.
+            </p>
+            <ul class="mcp-features">
+              <li>Dashboard personnalisé et partage sécurisé des médias</li>
+              <li>Sessions trimestrielles d'idéation avec notre direction artistique</li>
+              <li>Accès anticipé aux nouvelles productions et aux avant-premières</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Rejoindre le MCP</a>
+              <a class="btn btn-secondary" href="mailto:bonjour@motel.film">Demander une démonstration</a>
+            </div>
+          </div>
+          <div class="section-mcp__media">
+            <img src="https://images.unsplash.com/photo-1529158062015-cad636e69505?auto=format&fit=crop&w=900&q=80" alt="Interface digitale" />
+          </div>
+        </div>
+      </section>
 
+      <section class="section section--light" id="news">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Actualités</p>
+            <h2>Les coulisses du studio</h2>
+          </div>
+          <a class="link-arrow" href="https://www.instagram.com/motel.film/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <div class="grid grid--3 news-grid">
+          <article class="news-card">
+            <p class="news-date">Mai 2024</p>
+            <h3>Ouverture de notre résidence créative</h3>
+            <p>
+              Un lieu pensé pour accueillir artistes et partenaires en immersion, doté d'une salle de projection et d'un studio son.
+            </p>
+          </article>
+          <article class="news-card">
+            <p class="news-date">Avril 2024</p>
+            <h3>Projection « Horizons » au MK2 Quai de Loire</h3>
+            <p>
+              Avant-première en présence des équipes et de la presse, suivie d'une performance live des artistes de la bande originale.
+            </p>
+          </article>
+          <article class="news-card">
+            <p class="news-date">Mars 2024</p>
+            <h3>Partenariat avec Musée d'Orsay</h3>
+            <p>
+              Réalisation d'une série de films courts autour de l'exposition « Matière Lumière », disponible sur la plateforme du musée.
+            </p>
+          </article>
+        </div>
+      </section>
 
-<!-- Formulaire -->
-<div class="form">
+      <section class="section section--accent" id="contact">
+        <div class="section-intro">
+          <p class="eyebrow">Contact</p>
+          <h2>Discutons de votre prochain projet.</h2>
+          <p>
+            Dites-nous ce que vous souhaitez raconter : nous concevrons ensemble l'expérience filmique la plus juste pour votre audience.
+          </p>
+        </div>
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Nom</label>
+            <input id="name" name="name" type="text" placeholder="Votre nom" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="votre@email.com" required />
+          </div>
+          <div class="form-group form-group--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Parlez-nous de votre projet"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
 
-	<h2>Bonjour!</h2>
-	<h2>Souscrivez à notre newsletter</h2>
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div>
+          <a class="brand" href="#home">Motel</a>
+          <p>Studio de création filmique indépendant basé à Paris.</p>
+        </div>
+        <div class="footer-links">
+          <a href="mailto:bonjour@motel.film">bonjour@motel.film</a>
+          <a href="https://www.instagram.com/motel.film/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://vimeo.com/motel" target="_blank" rel="noopener">Vimeo</a>
+        </div>
+        <p class="footer-copy">© <span id="year"></span> Motel. Tous droits réservés.</p>
+      </div>
+    </footer>
 
-		 <form action="#" method="post">
-		      <input type="text" name="email" placeholder="Type your email">
-		      <input type="submit" name="submit" value="Souscrire">
-		 </form>
-</div>     
+    <script>
+      const toggle = document.querySelector('.nav-toggle');
+      const navigation = document.querySelector('.navigation');
 
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true' || false;
+        toggle.setAttribute('aria-expanded', !expanded);
+        toggle.classList.toggle('is-open');
+        navigation.classList.toggle('is-open');
+      });
 
-<!-- Bas de page -->
-<div id="footer">
-    <ul class="list-inline network">
-      <li><a href="https://www.facebook.com/"><i class="fab fa-facebook-square"></i></a></li>
-      <li><a href="https://twitter.com/"><i class="fab fa-twitter-square"></i></a></li>
-      <li><a href="https://www.pinterest.fr/"><i class="fab fa-pinterest-square"></i></a></li>
-      <li><a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a></li>
-    </ul>
-
-<div class="name">
-<p>©BordeauxRiver</p> 
-</div>    
-</div>    
-
-
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
-
-
-</body>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
 </html>
